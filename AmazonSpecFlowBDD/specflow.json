@@ -1,0 +1,11 @@
+{
+  "language": {
+    "feature": "en"
+  },
+  "runtime": {
+    "missingOrPendingStepsOutcome": "Error"
+  },
+  "generator": {
+    "allowDebugGeneratedFiles": false
+  }
+}
