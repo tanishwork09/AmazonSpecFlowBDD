@@ -21,6 +21,7 @@ namespace AmazonSpecFlowBDD.Features
     [System.Runtime.CompilerServices.CompilerGeneratedAttribute()]
     [NUnit.Framework.TestFixtureAttribute()]
     [NUnit.Framework.DescriptionAttribute("Amazon product checkout and safe payment cancellation")]
+    [NUnit.Framework.CategoryAttribute("UI")]
     [NUnit.Framework.CategoryAttribute("Product")]
     [NUnit.Framework.CategoryAttribute("Checkout")]
     [NUnit.Framework.CategoryAttribute("SafePaymentCancellation")]
@@ -30,6 +31,7 @@ namespace AmazonSpecFlowBDD.Features
         private TechTalk.SpecFlow.ITestRunner testRunner;
         
         private static string[] featureTags = new string[] {
+                "UI",
                 "Product",
                 "Checkout",
                 "SafePaymentCancellation"};
@@ -42,8 +44,8 @@ namespace AmazonSpecFlowBDD.Features
         {
             testRunner = TechTalk.SpecFlow.TestRunnerManager.GetTestRunner();
             TechTalk.SpecFlow.FeatureInfo featureInfo = new TechTalk.SpecFlow.FeatureInfo(new System.Globalization.CultureInfo("en"), "Features", "Amazon product checkout and safe payment cancellation", "  As an Amazon customer\r\n  I want to search for a product using Excel test data\r\n" +
-                    "  So that I can add the product to the cart,\r\n  reach the payment page and cance" +
-                    "l before placing the order", ProgrammingLanguage.CSharp, featureTags);
+                    "  So that I can add the product to the cart,\r\n  reach the payment page\r\n  and ca" +
+                    "ncel before placing the order", ProgrammingLanguage.CSharp, featureTags);
             testRunner.OnFeatureStart(featureInfo);
         }
         
@@ -90,7 +92,7 @@ namespace AmazonSpecFlowBDD.Features
             System.Collections.Specialized.OrderedDictionary argumentsOfScenario = new System.Collections.Specialized.OrderedDictionary();
             argumentsOfScenario.Add("ProductTestCaseId", productTestCaseId);
             TechTalk.SpecFlow.ScenarioInfo scenarioInfo = new TechTalk.SpecFlow.ScenarioInfo("Search product, apply filters and cancel checkout before payment", null, tagsOfScenario, argumentsOfScenario, featureTags);
-#line 11
+#line 13
   this.ScenarioInitialize(scenarioInfo);
 #line hidden
             if ((TagHelper.ContainsIgnoreTag(tagsOfScenario) || TagHelper.ContainsIgnoreTag(featureTags)))
@@ -100,40 +102,40 @@ namespace AmazonSpecFlowBDD.Features
             else
             {
                 this.ScenarioStart();
-#line 12
+#line 14
     testRunner.Given("user opens Amazon India", ((string)(null)), ((TechTalk.SpecFlow.Table)(null)), "Given ");
 #line hidden
-#line 13
+#line 15
     testRunner.And("user signs in using Excel login test case \"VALID_01\"", ((string)(null)), ((TechTalk.SpecFlow.Table)(null)), "And ");
 #line hidden
-#line 15
+#line 17
     testRunner.When(string.Format("user loads Excel product journey test case \"{0}\"", productTestCaseId), ((string)(null)), ((TechTalk.SpecFlow.Table)(null)), "When ");
 #line hidden
-#line 16
+#line 18
     testRunner.And("user selects the configured matching search suggestion", ((string)(null)), ((TechTalk.SpecFlow.Table)(null)), "And ");
 #line hidden
-#line 17
+#line 19
     testRunner.And("user applies the configured rating and price filters", ((string)(null)), ((TechTalk.SpecFlow.Table)(null)), "And ");
 #line hidden
-#line 18
+#line 20
     testRunner.And("user opens the configured filtered product result", ((string)(null)), ((TechTalk.SpecFlow.Table)(null)), "And ");
 #line hidden
-#line 19
+#line 21
     testRunner.And("user adds the selected product to cart", ((string)(null)), ((TechTalk.SpecFlow.Table)(null)), "And ");
 #line hidden
-#line 20
+#line 22
     testRunner.And("user proceeds to checkout using the configured delivery address mode", ((string)(null)), ((TechTalk.SpecFlow.Table)(null)), "And ");
 #line hidden
-#line 22
+#line 24
     testRunner.Then("Amazon payment checkout page should be displayed", ((string)(null)), ((TechTalk.SpecFlow.Table)(null)), "Then ");
 #line hidden
-#line 24
+#line 26
     testRunner.When("user selects the configured payment method without submitting payment details", ((string)(null)), ((TechTalk.SpecFlow.Table)(null)), "When ");
 #line hidden
-#line 25
+#line 27
     testRunner.And("user cancels checkout before payment authorization", ((string)(null)), ((TechTalk.SpecFlow.Table)(null)), "And ");
 #line hidden
-#line 27
+#line 29
     testRunner.Then("user should return to cart or checkout and no order should be placed", ((string)(null)), ((TechTalk.SpecFlow.Table)(null)), "Then ");
 #line hidden
             }

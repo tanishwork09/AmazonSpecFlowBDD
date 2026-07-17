@@ -21,6 +21,7 @@ namespace AmazonSpecFlowBDD.Features
     [System.Runtime.CompilerServices.CompilerGeneratedAttribute()]
     [NUnit.Framework.TestFixtureAttribute()]
     [NUnit.Framework.DescriptionAttribute("Amazon login using Excel data")]
+    [NUnit.Framework.CategoryAttribute("UI")]
     [NUnit.Framework.CategoryAttribute("Login")]
     public partial class AmazonLoginUsingExcelDataFeature
     {
@@ -28,6 +29,7 @@ namespace AmazonSpecFlowBDD.Features
         private TechTalk.SpecFlow.ITestRunner testRunner;
         
         private static string[] featureTags = new string[] {
+                "UI",
                 "Login"};
         
 #line 1 "Login.feature"
@@ -37,9 +39,8 @@ namespace AmazonSpecFlowBDD.Features
         public virtual void FeatureSetup()
         {
             testRunner = TechTalk.SpecFlow.TestRunnerManager.GetTestRunner();
-            TechTalk.SpecFlow.FeatureInfo featureInfo = new TechTalk.SpecFlow.FeatureInfo(new System.Globalization.CultureInfo("en"), "Features", "Amazon login using Excel data", "  As an automation trainee\r\n  I want Amazon login scenarios to obtain data from E" +
-                    "xcel\r\n  So that valid, negative and intentional-failure cases are separated clea" +
-                    "rly", ProgrammingLanguage.CSharp, featureTags);
+            TechTalk.SpecFlow.FeatureInfo featureInfo = new TechTalk.SpecFlow.FeatureInfo(new System.Globalization.CultureInfo("en"), "Features", "Amazon login using Excel data", "  Validate positive, negative and intentional\r\n  failure login cases using Excel " +
+                    "test data.", ProgrammingLanguage.CSharp, featureTags);
             testRunner.OnFeatureStart(featureInfo);
         }
         
@@ -79,14 +80,14 @@ namespace AmazonSpecFlowBDD.Features
         
         [NUnit.Framework.TestAttribute()]
         [NUnit.Framework.DescriptionAttribute("Login with valid credentials from Excel")]
-        [NUnit.Framework.CategoryAttribute("ValidLogin")]
+        [NUnit.Framework.CategoryAttribute("Positive")]
         public void LoginWithValidCredentialsFromExcel()
         {
             string[] tagsOfScenario = new string[] {
-                    "ValidLogin"};
+                    "Positive"};
             System.Collections.Specialized.OrderedDictionary argumentsOfScenario = new System.Collections.Specialized.OrderedDictionary();
             TechTalk.SpecFlow.ScenarioInfo scenarioInfo = new TechTalk.SpecFlow.ScenarioInfo("Login with valid credentials from Excel", null, tagsOfScenario, argumentsOfScenario, featureTags);
-#line 8
+#line 9
   this.ScenarioInitialize(scenarioInfo);
 #line hidden
             if ((TagHelper.ContainsIgnoreTag(tagsOfScenario) || TagHelper.ContainsIgnoreTag(featureTags)))
@@ -96,13 +97,13 @@ namespace AmazonSpecFlowBDD.Features
             else
             {
                 this.ScenarioStart();
-#line 9
+#line 10
     testRunner.Given("user opens Amazon India", ((string)(null)), ((TechTalk.SpecFlow.Table)(null)), "Given ");
 #line hidden
-#line 10
+#line 11
     testRunner.When("user logs in using Excel login test case \"VALID_01\"", ((string)(null)), ((TechTalk.SpecFlow.Table)(null)), "When ");
 #line hidden
-#line 11
+#line 12
     testRunner.Then("login result should match the Excel expectation", ((string)(null)), ((TechTalk.SpecFlow.Table)(null)), "Then ");
 #line hidden
             }
@@ -111,14 +112,14 @@ namespace AmazonSpecFlowBDD.Features
         
         [NUnit.Framework.TestAttribute()]
         [NUnit.Framework.DescriptionAttribute("Reject invalid credentials from Excel")]
-        [NUnit.Framework.CategoryAttribute("NegativeLogin")]
+        [NUnit.Framework.CategoryAttribute("Negative")]
         public void RejectInvalidCredentialsFromExcel()
         {
             string[] tagsOfScenario = new string[] {
-                    "NegativeLogin"};
+                    "Negative"};
             System.Collections.Specialized.OrderedDictionary argumentsOfScenario = new System.Collections.Specialized.OrderedDictionary();
             TechTalk.SpecFlow.ScenarioInfo scenarioInfo = new TechTalk.SpecFlow.ScenarioInfo("Reject invalid credentials from Excel", null, tagsOfScenario, argumentsOfScenario, featureTags);
-#line 14
+#line 15
   this.ScenarioInitialize(scenarioInfo);
 #line hidden
             if ((TagHelper.ContainsIgnoreTag(tagsOfScenario) || TagHelper.ContainsIgnoreTag(featureTags)))
@@ -128,13 +129,13 @@ namespace AmazonSpecFlowBDD.Features
             else
             {
                 this.ScenarioStart();
-#line 15
+#line 16
     testRunner.Given("user opens Amazon India", ((string)(null)), ((TechTalk.SpecFlow.Table)(null)), "Given ");
 #line hidden
-#line 16
+#line 17
     testRunner.When("user logs in using Excel login test case \"INVALID_01\"", ((string)(null)), ((TechTalk.SpecFlow.Table)(null)), "When ");
 #line hidden
-#line 17
+#line 18
     testRunner.Then("login result should match the Excel expectation", ((string)(null)), ((TechTalk.SpecFlow.Table)(null)), "Then ");
 #line hidden
             }
@@ -142,17 +143,17 @@ namespace AmazonSpecFlowBDD.Features
         }
         
         [NUnit.Framework.TestAttribute()]
-        [NUnit.Framework.DescriptionAttribute("Demonstrate a failed NUnit login test")]
+        [NUnit.Framework.DescriptionAttribute("Demonstrate a failed login test")]
         [NUnit.Framework.IgnoreAttribute("Ignored scenario")]
         [NUnit.Framework.CategoryAttribute("IntentionalFail")]
-        public void DemonstrateAFailedNUnitLoginTest()
+        public void DemonstrateAFailedLoginTest()
         {
             string[] tagsOfScenario = new string[] {
                     "IntentionalFail",
                     "ignore"};
             System.Collections.Specialized.OrderedDictionary argumentsOfScenario = new System.Collections.Specialized.OrderedDictionary();
-            TechTalk.SpecFlow.ScenarioInfo scenarioInfo = new TechTalk.SpecFlow.ScenarioInfo("Demonstrate a failed NUnit login test", null, tagsOfScenario, argumentsOfScenario, featureTags);
-#line 20
+            TechTalk.SpecFlow.ScenarioInfo scenarioInfo = new TechTalk.SpecFlow.ScenarioInfo("Demonstrate a failed login test", null, tagsOfScenario, argumentsOfScenario, featureTags);
+#line 22
   this.ScenarioInitialize(scenarioInfo);
 #line hidden
             if ((TagHelper.ContainsIgnoreTag(tagsOfScenario) || TagHelper.ContainsIgnoreTag(featureTags)))
@@ -162,13 +163,13 @@ namespace AmazonSpecFlowBDD.Features
             else
             {
                 this.ScenarioStart();
-#line 21
+#line 23
     testRunner.Given("user opens Amazon India", ((string)(null)), ((TechTalk.SpecFlow.Table)(null)), "Given ");
 #line hidden
-#line 22
+#line 24
     testRunner.When("user logs in using Excel login test case \"DEMO_FAIL_01\"", ((string)(null)), ((TechTalk.SpecFlow.Table)(null)), "When ");
 #line hidden
-#line 23
+#line 25
     testRunner.Then("login result should match the Excel expectation", ((string)(null)), ((TechTalk.SpecFlow.Table)(null)), "Then ");
 #line hidden
             }

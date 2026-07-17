@@ -1,3 +1,4 @@
+@UI
 @Product
 @Checkout
 @SafePaymentCancellation
@@ -6,7 +7,8 @@ Feature: Amazon product checkout and safe payment cancellation
   As an Amazon customer
   I want to search for a product using Excel test data
   So that I can add the product to the cart,
-  reach the payment page and cancel before placing the order
+  reach the payment page
+  and cancel before placing the order
 
   Scenario Outline: Search product, apply filters and cancel checkout before payment
     Given user opens Amazon India
